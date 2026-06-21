@@ -14,5 +14,7 @@ A Java CLI application for managing student records and calculating grades.
 - CLI application
 
 ## How to run
+```bash
 javac *.java
 java StudentGradeManager
+```
